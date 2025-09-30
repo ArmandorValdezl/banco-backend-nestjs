@@ -1,0 +1,14 @@
+doctype html
+html
+  head
+    title Has Recibido Dinero
+  body
+    h1 Hola, #{receiverName}!
+    p ¡Buenas noticias! Has recibido una nueva transferencia.
+    p 
+      strong Monto: 
+      | +#{amount}
+    p 
+      strong Remitente: 
+      | #{senderName}
+    p Tu nuevo saldo es: #{receiverBalance}
